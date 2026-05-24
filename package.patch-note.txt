@@ -1,0 +1,16 @@
+GKLI FIN v10.0 — Importação Orçamentária regenerada
+
+Incluído/ajustado:
+- Submódulo /app/orcamento/importar.
+- Preview em /app/orcamento/importar/[id].
+- Importação de XLSX/CSV para previsão orçamentária.
+- Planilha padrão em public/templates/gkli_fin_modelo_importacao_orcamento.xlsx.
+- CSV padrão em public/templates/gkli_fin_modelo_importacao_orcamento.csv.
+- Link direto no módulo Orçamento para importar e baixar modelo.
+- SQL em database/13_fin_importacao_orcamento.sql e supabase/sql/13_fin_importacao_orcamento.sql.
+- Dependência xlsx adicionada ao package.json.
+
+Após descompactar:
+1. Rodar npm install para instalar xlsx.
+2. Rodar o SQL 13_fin_importacao_orcamento.sql no Supabase.
+3. Abrir /app/orcamento/importar.

@@ -1,0 +1,15 @@
+export const GX_SPRINT_B_TEST_CHECKLIST = [
+  "Executar SQL 016 sem erro.",
+  "Abrir /app/gx sem erro.",
+  "Verificar GXPolishedLoadingState.",
+  "Verificar GXPolishedEmptyState.",
+  "Verificar GXPolishedErrorState.",
+  "Testar viewport mobile.",
+  "Verificar GXPolishedMobileHUD.",
+  "Verificar GXMobileActionSheet.",
+  "Testar performance guard safe/light/immersive.",
+  "Verificar copy de comeback Farm.",
+  "Verificar copy de treino Body.",
+  "Registrar UX feedback via RPC.",
+  "Registrar Mobile Quick Action via RPC.",
+]
